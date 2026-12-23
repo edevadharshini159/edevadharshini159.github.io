@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portfolio of Devadharshini Eswaran, Product Analyst with 3+ years in B2B product and business analysis across India and the USA.">
+<title>Devadharshini E</title>
+<meta name="claude:search" content="A one-page professional portfolio for a Product Analyst, in violet and soft grey with light and dark modes. It shows a four-stage working process, tabbed project case studies, a career timeline, skills, education, working principles and contact details. Similar to a personal resume website or PM portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a calm, corporate one-pager. Hero with contact details up front, then projects, experience timeline, skills, education. */
+:root{
+  --bg:#F6F5FA; --surface:#FFFFFF; --ink:#1A1530; --muted:#5F5A73; --line:#E2DFEC;
+  --accent:#6D4AE0; --accent-soft:#EEE9FC; --deep:#231A45; --deep-ink:#EFEBFB; --live:#1F9D62;
+  --f-display:"Manrope", "Segoe UI", system-ui, sans-serif;
+  --f-body:"Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --r:10px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#110E1C; --surface:#1A1628; --ink:#ECE9F5; --muted:#A39DB8; --line:#2D2742;
+  --accent:#A78BFA; --accent-soft:#2A2245; --deep:#1F1935; --deep-ink:#ECE9F5; --live:#4ADE9A; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#110E1C; --surface:#1A1628; --ink:#ECE9F5; --muted:#A39DB8; --line:#2D2742;
+  --accent:#A78BFA; --accent-soft:#2A2245; --deep:#1F1935; --deep-ink:#ECE9F5; --live:#4ADE9A; color-scheme:dark}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.15}
+p{margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);font-weight:500}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+svg.i{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* Nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.mark{font-family:var(--f-display);font-weight:800;font-size:1.05rem;text-decoration:none;letter-spacing:-.01em}
+.navlinks{display:flex;align-items:center;gap:24px}
+.navlinks a{text-decoration:none;font-size:.9rem;color:var(--muted);font-weight:500}
+.navlinks a:hover{color:var(--ink)}
+.theme-btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);width:36px;height:36px;border-radius:50%;cursor:pointer;display:grid;place-items:center}
+@media (max-width:760px){.navlinks a{display:none}}
+
+/* Hero */
+.hero{padding-block:72px 64px;position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(color-mix(in srgb,var(--accent) 22%,transparent) 1px,transparent 1.4px);background-size:22px 22px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 85%);mask-image:linear-gradient(180deg,#000 0%,transparent 85%)}
+.status{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.86rem;font-weight:500;color:var(--muted)}
+.status b{color:var(--ink);font-weight:600}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--live);box-shadow:0 0 0 0 color-mix(in srgb,var(--live) 60%,transparent);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.statement{font-family:var(--f-display);font-size:clamp(1.25rem,2.4vw,1.6rem);font-weight:600;line-height:1.35;letter-spacing:-.01em;margin-top:18px;max-width:30ch;text-wrap:balance}
+.statement em{font-style:normal;color:var(--accent)}
+.toolkit{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+.toolkit span:first-child{font-family:var(--f-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.12em}
+.toolkit b{font-weight:600;color:var(--ink)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:start}
+.hero-grid > *{min-width:0}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);font-weight:800;letter-spacing:-.035em;margin-top:22px}
+.role{font-family:var(--f-mono);font-size:.85rem;font-weight:500;color:var(--accent);margin-top:12px;letter-spacing:.04em;text-transform:uppercase}
+.lede{font-size:1.02rem;color:var(--muted);max-width:60ch;margin-top:14px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:8px;font-weight:600;font-size:.93rem;text-decoration:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-family:inherit}
+.btn.primary{background:var(--accent);color:var(--surface);border-color:var(--accent)}
+:root[data-theme="dark"] .btn.primary{color:var(--bg)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.primary{color:var(--bg)}}
+.btn:hover{border-color:var(--accent)}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.contact-card{padding:24px;display:grid;gap:4px}
+.contact-card h2{font-size:.78rem;font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.14em;color:var(--muted);font-weight:500;margin-bottom:10px}
+.c-row{display:grid;grid-template-columns:36px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.c-row:first-of-type{border-top:0}
+.c-row > div{min-width:0}
+.c-ico{width:36px;height:36px;border-radius:8px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center}
+.c-label{font-size:.75rem;color:var(--muted);display:block;line-height:1.3}
+.c-val{font-weight:500;font-size:.95rem;overflow-wrap:anywhere;text-decoration:none;user-select:all}
+a.c-val{user-select:auto}
+a.c-val:hover{color:var(--accent)}
+.copy{border:1px solid var(--line);background:transparent;color:var(--muted);font-size:.75rem;font-weight:500;padding:5px 10px;border-radius:6px;cursor:pointer;font-family:inherit}
+.copy:hover{color:var(--ink);border-color:var(--accent)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px}
+.stat{padding:20px 22px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat strong{display:block;font-family:var(--f-display);font-size:1.75rem;font-weight:800;letter-spacing:-.02em;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.88rem}
+
+/* Sections */
+section.block{padding-block:84px 0}
+.sec-head{margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.8rem,3.4vw,2.4rem);font-weight:800;letter-spacing:-.02em;margin-top:8px}
+
+/* Projects */
+.board{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.project{padding:26px;display:flex;flex-direction:column;gap:12px;transition:box-shadow .2s,border-color .2s}
+.project:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 14px 30px -22px rgba(35,26,69,.45)}
+.p-cat{font-family:var(--f-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.project h3{font-size:1.28rem;font-weight:700;letter-spacing:-.01em}
+.client{color:var(--accent);font-weight:600;font-size:.88rem;margin-top:-4px}
+.project p.desc{color:var(--muted);font-size:.96rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.tag{font-size:.76rem;font-weight:500;padding:4px 10px;border-radius:5px;background:var(--accent-soft);color:var(--ink)}
+
+/* Case studies */
+.sec-sub{color:var(--muted);max-width:64ch;margin-top:12px}
+.cases{display:grid;gap:24px}
+.case{display:grid;grid-template-columns:320px 1fr;overflow:hidden}
+.case > *{min-width:0}
+.case-side{padding:28px;background:color-mix(in srgb,var(--accent-soft) 55%,var(--surface));border-right:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.case-side h3{font-size:1.3rem;font-weight:800;letter-spacing:-.01em}
+.facts{margin:6px 0 0;display:grid;gap:10px}
+.facts div{display:grid;gap:1px}
+.facts dt{font-family:var(--f-mono);font-size:.68rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.facts dd{margin:0;font-size:.9rem;font-weight:500}
+.case-main{padding:28px 32px;display:grid;gap:20px}
+.cs h4{font-family:var(--f-display);font-size:.95rem;font-weight:700;margin:0 0 6px}
+.cs p,.cs li{color:var(--muted);font-size:.96rem}
+.cs ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.cs li::marker{color:var(--accent)}
+.cs.two{display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
+.cs.two > div{min-width:0}
+.cs li b{color:var(--ink);font-weight:600}
+.metrics{display:flex;flex-wrap:wrap;gap:8px}
+.metric{font-size:.82rem;font-weight:500;padding:5px 11px;border-radius:999px;border:1px dashed color-mix(in srgb,var(--accent) 55%,var(--line));color:var(--accent)}
+@media (max-width:640px){.cs.two{grid-template-columns:1fr;gap:20px}}
+.cs.out{border-top:1px solid var(--line);padding-top:16px}
+.cs.out p{color:var(--ink)}
+@media (max-width:860px){.case{grid-template-columns:1fr}.case-side{border-right:0;border-bottom:1px solid var(--line)}.case-main{padding:24px}}
+
+
+/* How I work: a four-stage pipeline */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;counter-reset:stage}
+.flow > *{min-width:0}
+.stage{position:relative;padding:0 22px 0 0}
+.stage-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.stage-num{width:40px;height:40px;border-radius:50%;background:var(--accent);color:var(--surface);display:grid;place-items:center;font-family:var(--f-mono);font-weight:500;font-size:.85rem;flex:none;position:relative;z-index:1}
+.stage-line{flex:1;height:2px;background:linear-gradient(90deg,var(--accent),color-mix(in srgb,var(--accent) 15%,var(--line)))}
+.stage:last-child .stage-line{background:transparent}
+.stage h3{font-size:1.25rem;font-weight:800;letter-spacing:-.01em}
+.stage .q{font-family:var(--f-mono);font-size:.78rem;color:var(--accent);margin-top:4px}
+.stage p.d{color:var(--muted);font-size:.94rem;margin-top:10px}
+.stage dl{margin:16px 0 0;display:grid;gap:10px}
+.stage dt{font-family:var(--f-mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.stage dd{margin:2px 0 0;font-size:.88rem;font-weight:500}
+:root[data-theme="dark"] .stage-num{color:var(--bg)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .stage-num{color:var(--bg)}}
+@media (max-width:900px){
+  .flow{grid-template-columns:1fr 1fr;row-gap:40px}
+  .stage:nth-child(2) .stage-line{background:transparent}
+}
+@media (max-width:560px){
+  .flow{grid-template-columns:1fr;row-gap:0}
+  .stage{display:grid;grid-template-columns:40px 1fr;gap:0 16px;padding:0 0 32px}
+  .stage-head{grid-row:1 / span 6;flex-direction:column;margin:0;align-self:stretch}
+  .stage-line,.stage:nth-child(2) .stage-line{width:2px;height:auto;flex:1;background:var(--line)}
+  .stage:last-child .stage-line{background:transparent}
+}
+
+/* Case-study tabs */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:20px;scrollbar-width:thin}
+.tab{flex:none;display:grid;gap:2px;text-align:left;padding:12px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);color:var(--ink);cursor:pointer;font-family:inherit;min-width:200px}
+.tab span{font-family:var(--f-mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.tab b{font-family:var(--f-display);font-size:.95rem;font-weight:700}
+.tab:hover{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.tab[aria-selected="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 -3px 0 var(--accent)}
+.tab[aria-selected="true"] span{color:var(--accent)}
+.case-count{font-family:var(--f-mono);font-size:.75rem;color:var(--muted);margin-top:14px}
+
+/* Working principles */
+.principles{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.principle{padding:26px;display:grid;grid-template-columns:44px 1fr;gap:6px 18px;align-items:start}
+.principle .pi{grid-row:span 2;width:44px;height:44px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center}
+.principle .pi svg{width:22px;height:22px}
+.principle h3{font-size:1.12rem;font-weight:800}
+.principle p{color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.principles{grid-template-columns:1fr}}
+
+/* Domains strip */
+.domains{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:28px}
+.domains > span:first-child{font-family:var(--f-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-right:4px}
+.domain{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:.88rem;font-weight:500}
+.domain i{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+/* Experience */
+.entry{display:grid;grid-template-columns:190px 24px 1fr;gap:22px}
+.entry > *{min-width:0}
+.when{text-align:right;padding-top:2px}
+.when .dates{font-family:var(--f-mono);font-size:.8rem;color:var(--ink);display:block}
+.when .place{font-size:.86rem;color:var(--muted);margin-top:2px}
+.rail{position:relative;display:flex;justify-content:center}
+.rail::before{content:"";position:absolute;top:0;bottom:0;width:2px;background:var(--line)}
+.entry:last-child .rail::before{bottom:auto;height:14px}
+.dot{position:relative;width:13px;height:13px;border-radius:50%;background:var(--surface);border:3px solid var(--accent);margin-top:7px}
+.entry.now .dot{background:var(--accent)}
+.what{padding-bottom:46px}
+.what h3{font-size:1.3rem;font-weight:700;letter-spacing:-.01em}
+.org{font-weight:600;color:var(--accent);margin-top:2px}
+.badge{display:inline-block;font-size:.7rem;font-weight:600;background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:999px;margin-left:8px;vertical-align:middle;font-family:var(--f-body)}
+.what ul{margin:14px 0 0;padding-left:18px;display:grid;gap:8px;color:var(--muted);max-width:70ch}
+.what li::marker{color:var(--accent)}
+.note{font-size:.88rem;color:var(--muted);margin-top:12px;font-style:italic}
+
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skill-group{padding:22px}
+.skill-group h3{font-size:1rem;font-weight:700;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-size:.85rem;padding:5px 11px;border-radius:6px;border:1px solid var(--line);color:var(--ink)}
+
+/* Education */
+.edu{display:grid;grid-template-columns:1.3fr 1fr;gap:24px}
+.edu > *{min-width:0}
+.edu-list{padding:8px 26px}
+.degree{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.degree h3{font-size:1.12rem;font-weight:700}
+.degree .gpa{font-family:var(--f-mono);font-size:.84rem;color:var(--accent);text-align:right;white-space:nowrap}
+.degree .sub{color:var(--muted);font-size:.94rem}
+.degree .yr{font-family:var(--f-mono);font-size:.78rem;color:var(--muted);text-align:right;white-space:nowrap}
+.abroad{color:var(--muted);font-size:.9rem;padding-block:18px}
+.certs{background:var(--deep);color:var(--deep-ink);border-radius:var(--r);padding:26px;display:grid;gap:18px;align-content:start}
+.certs .eyebrow{color:color-mix(in srgb,var(--deep-ink) 70%,var(--deep))}
+.cert{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;font-weight:500}
+.seal{width:40px;height:40px;border-radius:8px;border:1px solid color-mix(in srgb,var(--deep-ink) 35%,var(--deep));display:grid;place-items:center;font-family:var(--f-mono);font-size:.6rem;font-weight:500}
+
+/* Contact footer */
+.contact{margin-top:96px;background:var(--deep);color:var(--deep-ink)}
+.contact .wrap{padding-block:64px 40px}
+.contact .eyebrow{color:color-mix(in srgb,var(--deep-ink) 70%,var(--deep))}
+.contact h2{font-size:clamp(1.9rem,4.5vw,3rem);font-weight:800;letter-spacing:-.025em;margin-top:10px;max-width:22ch}
+.contact p.sub{opacity:.75;margin-top:12px;max-width:56ch}
+.foot-contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.fc{border:1px solid color-mix(in srgb,var(--deep-ink) 20%,var(--deep));border-radius:var(--r);padding:18px;min-width:0}
+.fc span{display:block;font-size:.75rem;opacity:.65;text-transform:uppercase;letter-spacing:.1em;font-family:var(--f-mono)}
+.fc a,.fc b{display:block;margin-top:6px;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.fc a:hover{text-decoration:underline}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:52px;padding-top:22px;border-top:1px solid color-mix(in srgb,var(--deep-ink) 18%,var(--deep));opacity:.7;font-size:.85rem}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .board,.edu{grid-template-columns:1fr}
+  .skills{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(3){border-left:0;padding-left:0}
+  .foot-contacts{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .hero{padding-block:44px 40px}
+  .skills{grid-template-columns:1fr}
+  .entry{grid-template-columns:18px 1fr;gap:14px}
+  .when{grid-column:2;grid-row:1;text-align:left}
+  .rail{grid-column:1;grid-row:1 / span 2}
+  .what{grid-column:2;padding-bottom:38px}
+  section.block{padding-block:64px 0}
+  .edu-list{padding:4px 18px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pulse{animation:none}.project{transition:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top">Devadharshini E</a>
+    <div class="navlinks">
+      <a href="#process">How I work</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme">
+        <svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="status"><span class="pulse" aria-hidden="true"></span>Currently <b>Product Analyst at Pepagora</b></p>
+        <h1>Devadharshini Eswaran</h1>
+        <p class="role">Product Analyst · Business Analyst · CSPO</p>
+        <p class="statement">I turn business needs into <em>clear, buildable requirements</em> that engineering teams can ship with confidence.</p>
+        <p class="lede">3+ years in B2B product and business analysis across India and the USA. I write user stories and PRDs, prioritize backlogs, prototype in Figma and back decisions with SQL, Power BI and Tableau.</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Contact me</a>
+          <a class="btn" href="#projects">View projects</a>
+        </div>
+        <p class="toolkit"><span>Works with</span><b>JIRA</b><b>Confluence</b><b>Figma</b><b>SQL</b><b>Power BI</b><b>Tableau</b><b>Claude</b></p>
+      </div>
+
+      <aside class="card contact-card" aria-label="Contact details">
+        <h2>Contact details</h2>
+        <div class="c-row">
+          <span class="c-ico"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+          <div><span class="c-label">Email</span><span class="c-val" id="v-email">e.devadharshini@gmail.com</span></div>
+          <button class="copy" type="button" data-copy="v-email">Copy</button>
+        </div>
+        <div class="c-row">
+          <span class="c-ico"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+          <div><span class="c-label">Mobile</span><span class="c-val" id="v-phone">+91 88833 57641</span></div>
+          <button class="copy" type="button" data-copy="v-phone">Copy</button>
+        </div>
+        <div class="c-row">
+          <span class="c-ico"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></span>
+          <div><span class="c-label">LinkedIn</span><a class="c-val" href="https://www.linkedin.com/in/devadharshinieswaran" target="_blank" rel="noopener">in/devadharshinieswaran</a></div>
+          <span></span>
+        </div>
+        <div class="c-row">
+          <span class="c-ico"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <div><span class="c-label">Location</span><span class="c-val">Coimbatore, Tamil Nadu, India</span></div>
+          <span></span>
+        </div>
+      </aside>
+    </div>
+
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><strong>3+ years</strong><span>Product &amp; business analysis</span></div>
+        <div class="stat"><strong>India · USA</strong><span>Cross-market delivery</span></div>
+        <div class="stat"><strong>MBA</strong><span>Business Analytics, CGPA 3.7/4</span></div>
+        <div class="stat"><strong>CSPO · SMAC</strong><span>Scrum certified</span></div>
+      </div>
+      <div class="domains"><span>Domains</span><span class="domain"><i></i>B2B marketplaces</span><span class="domain"><i></i>Healthcare claims</span><span class="domain"><i></i>Banking &amp; AML</span><span class="domain"><i></i>Fraud analytics</span><span class="domain"><i></i>Supply chain</span></div>
+    </div>
+  </header>
+
+  <section class="block" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">How I work</p>
+        <h2>From a vague idea to a shipped release</h2>
+        <p class="sec-sub">The same four stages run through every project below, whether it is a marketplace feature, a claims dashboard or a compliance workflow.</p>
+      </div>
+      <div class="flow">
+        <div class="stage">
+          <div class="stage-head"><span class="stage-num">01</span><span class="stage-line"></span></div>
+          <h3>Discover</h3><p class="q">What problem is worth solving?</p>
+          <p class="d">Talk to stakeholders and users, study competitors and map today's workflow to find the real gaps.</p>
+          <dl><div><dt>I produce</dt><dd>Competitor matrix, as-is process map, opportunity list</dd></div><div><dt>Tools</dt><dd>Miro, Perplexity, Lucidchart</dd></div></dl>
+        </div>
+        <div class="stage">
+          <div class="stage-head"><span class="stage-num">02</span><span class="stage-line"></span></div>
+          <h3>Define</h3><p class="q">What exactly are we building?</p>
+          <p class="d">Turn needs into BRDs, PRDs and user stories with acceptance criteria, and prototype the flows so everyone agrees before build.</p>
+          <dl><div><dt>I produce</dt><dd>BRD / PRD, epics, user stories, Figma prototypes</dd></div><div><dt>Tools</dt><dd>Confluence, JIRA, Figma, Adobe XD</dd></div></dl>
+        </div>
+        <div class="stage">
+          <div class="stage-head"><span class="stage-num">03</span><span class="stage-line"></span></div>
+          <h3>Deliver</h3><p class="q">Are we building it right?</p>
+          <p class="d">Groom and prioritize the backlog, run Agile ceremonies, and work with QA on test scenarios and UAT.</p>
+          <dl><div><dt>I produce</dt><dd>Prioritized backlog, sprint plans, UAT sign-off</dd></div><div><dt>Tools</dt><dd>JIRA, Azure DevOps, MS Project</dd></div></dl>
+        </div>
+        <div class="stage">
+          <div class="stage-head"><span class="stage-num">04</span><span class="stage-line"></span></div>
+          <h3>Measure</h3><p class="q">Did it work, and what's next?</p>
+          <p class="d">Track adoption and KPIs after release, validate the data, and feed what we learn back into the roadmap.</p>
+          <dl><div><dt>I produce</dt><dd>KPI dashboards, release reviews, roadmap updates</dd></div><div><dt>Tools</dt><dd>SQL, Power BI, Tableau, Google Analytics</dd></div></dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="projects">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Key projects</p>
+        <h2>Selected work</h2>
+        <p class="sec-sub">Four projects across a B2B marketplace, healthcare and banking. Each follows how I work as a Product Analyst: understand the problem and the users, define the requirements, deliver with the team and measure the result.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Projects"><button class="tab" role="tab" id="tab-0" aria-controls="case-0" aria-selected="true" type="button"><span>B2B marketplace</span><b>Pepagora 2.0 roadmap</b></button><button class="tab" role="tab" id="tab-1" aria-controls="case-1" aria-selected="false" type="button"><span>Healthcare</span><b>Claims analytics</b></button><button class="tab" role="tab" id="tab-2" aria-controls="case-2" aria-selected="false" type="button"><span>Banking · Risk</span><b>Fraud monitoring</b></button><button class="tab" role="tab" id="tab-3" aria-controls="case-3" aria-selected="false" type="button"><span>Banking · Compliance</span><b>AML redesign</b></button></div>
+      <div class="cases">
+        <article class="card case" id="case-0" role="tabpanel" aria-labelledby="tab-0">
+          <div class="case-side">
+            <span class="p-cat">Product strategy · 2025 – Present</span>
+            <h3>Pepagora 2.0: AI-Led Product Roadmap</h3>
+            <p class="client">Pepagora · B2B marketplace</p>
+            <dl class="facts"><div><dt>Role</dt><dd>Product Analyst</dd></div><div><dt>Team</dt><dd>Leadership, UI/UX, engineering, data, QA</dd></div><div><dt>Deliverables</dt><dd>Competitor matrix, BRD, PRD, user stories, roadmap</dd></div></dl>
+            <div class="tags"><span class="tag">Market research</span><span class="tag">BRD / PRD</span><span class="tag">Prioritization</span><span class="tag">JIRA</span><span class="tag">UAT</span><span class="tag">Generative AI</span></div>
+          </div>
+          <div class="case-main">
+            <div class="cs two"><div><h4>Problem</h4><p>Pepagora 1.0 handled basic product listings and buyer enquiries. To compete with larger B2B marketplaces, leadership wanted 2.0 to use AI, but needed evidence on which features to build first.</p></div><div><h4>Users</h4><p>SME suppliers listing their products, business buyers sourcing them, and Pepagora's internal sales team.</p></div></div>
+            <div class="cs"><h4>What I did</h4><ul><li><b>Discovery.</b> Compared Pepagora with leading B2B marketplaces on features, onboarding and use of AI, and summarized the gaps in a competitor matrix.</li><li><b>Data.</b> Reviewed user behaviour and product metrics, such as where users dropped off in onboarding and enquiry flows, to back each opportunity with evidence.</li><li><b>Prioritization.</b> Built the 2.0 feature list and mind maps, ranked features by user value against effort, and drafted the release roadmap.</li><li><b>Requirements.</b> Wrote BRDs, PRDs, epics and user stories with acceptance criteria, and walked engineering and UI/UX through them in backlog grooming.</li><li><b>Delivery.</b> Wrote test scenarios with QA, supported UAT, ran functional, UI and regression checks, and validated each release after deployment.</li></ul></div>
+            <div class="cs"><h4>Metrics tracked</h4><div class="metrics"><span class="metric">Onboarding completion</span><span class="metric">Enquiry volume</span><span class="metric">Feature adoption</span><span class="metric">Post-release defects</span></div></div>
+          </div>
+        </article>
+
+        <article class="card case" id="case-1" role="tabpanel" aria-labelledby="tab-1">
+          <div class="case-side">
+            <span class="p-cat">Healthcare analytics · 2023 – 2025</span>
+            <h3>Medical Billing &amp; Claims Analytics</h3>
+            <p class="client">Inrika Inc · US healthcare client</p>
+            <dl class="facts"><div><dt>Role</dt><dd>Business Analyst / Scrum Master</dd></div><div><dt>Team</dt><dd>Billing stakeholders, data team, developers, QA</dd></div><div><dt>Deliverables</dt><dd>Claims workflow map, KPI definitions, dashboards</dd></div></dl>
+            <div class="tags"><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">Google Analytics</span><span class="tag">SQL</span><span class="tag">Process mapping</span></div>
+          </div>
+          <div class="case-main">
+            <div class="cs two"><div><h4>Problem</h4><p>The client's billing team could not easily see why claims were denied or delayed, so billing errors and slow payments were hard to fix at the source.</p></div><div><h4>Users</h4><p>Billing specialists, revenue cycle managers and the client's leadership team.</p></div></div>
+            <div class="cs"><h4>What I did</h4><ul><li><b>Discovery.</b> Met billing staff and mapped the claims lifecycle, from charge entry and claim submission through payer review to payment posting and denial follow-up, to find delays and rework.</li><li><b>Metric definitions.</b> Agreed clear definitions with stakeholders for claim approval rate, billing accuracy and payment cycle time, so every report used the same numbers.</li><li><b>Requirements.</b> Wrote user stories and acceptance criteria for the dashboard views and filters (payer, provider, date range), and documented data sources with the data team.</li><li><b>Build and validate.</b> Built the dashboards in Tableau, Power BI and Google Analytics, and checked the figures against source reports with SQL before release.</li><li><b>Delivery.</b> Ran UAT with the billing team and documented the claims workflow for ongoing use.</li></ul></div>
+            <div class="cs"><h4>Metrics tracked</h4><div class="metrics"><span class="metric">Claim approval rate</span><span class="metric">Billing accuracy</span><span class="metric">Payment cycle time</span><span class="metric">Denial reasons by payer</span></div></div>
+          </div>
+        </article>
+
+        <article class="card case" id="case-2" role="tabpanel" aria-labelledby="tab-2">
+          <div class="case-side">
+            <span class="p-cat">Banking · Risk · 2023 – 2025</span>
+            <h3>Fraud Monitoring Dashboard &amp; Prototype</h3>
+            <p class="client">Inrika Inc · Banking client</p>
+            <dl class="facts"><div><dt>Role</dt><dd>Business Analyst / Scrum Master</dd></div><div><dt>Team</dt><dd>Risk analysts, developers, QA</dd></div><div><dt>Deliverables</dt><dd>User flows, Figma prototype, user stories, dashboards</dd></div></dl>
+            <div class="tags"><span class="tag">Figma</span><span class="tag">Adobe XD</span><span class="tag">Power BI</span><span class="tag">Google Analytics</span><span class="tag">User flows</span></div>
+          </div>
+          <div class="case-main">
+            <div class="cs two"><div><h4>Problem</h4><p>Risk analysts reviewed suspicious transactions across several separate reports, which made it slow to spot high-risk accounts and regional patterns.</p></div><div><h4>Users</h4><p>Fraud and risk analysts, and the risk managers they report to.</p></div></div>
+            <div class="cs"><h4>What I did</h4><ul><li><b>Discovery.</b> Worked with risk analysts to understand how they review alerts and which signals, such as unusual amounts, locations and frequency, matter most.</li><li><b>Prototyping.</b> Designed user flows and clickable prototypes in Figma and Adobe XD for the alert list, account risk view and regional view, and refined them with stakeholder feedback.</li><li><b>Requirements.</b> Turned the approved screens into user stories with acceptance criteria and edge cases for developers.</li><li><b>Analytics.</b> Built Power BI and Google Analytics dashboards tracking transaction anomalies, geographic trends and high-risk accounts.</li><li><b>Delivery.</b> Ran sprint ceremonies and coordinated test planning and UAT with QA.</li></ul></div>
+            <div class="cs"><h4>Metrics tracked</h4><div class="metrics"><span class="metric">Transaction anomalies</span><span class="metric">High-risk accounts</span><span class="metric">Alerts by region</span><span class="metric">Trend over time</span></div></div>
+          </div>
+        </article>
+
+        <article class="card case" id="case-3" role="tabpanel" aria-labelledby="tab-3">
+          <div class="case-side">
+            <span class="p-cat">Banking · Compliance · 2023 – 2025</span>
+            <h3>AML Compliance Process Redesign</h3>
+            <p class="client">Inrika Inc · Banking client</p>
+            <dl class="facts"><div><dt>Role</dt><dd>Business Analyst / Scrum Master</dd></div><div><dt>Team</dt><dd>Compliance officers, product owners, developers</dd></div><div><dt>Deliverables</dt><dd>As-is / to-be flows, business rules, SOPs, API requirements</dd></div></dl>
+            <div class="tags"><span class="tag">Process flows</span><span class="tag">Business rules</span><span class="tag">SOPs</span><span class="tag">API requirements</span><span class="tag">Visio / Lucidchart</span></div>
+          </div>
+          <div class="case-main">
+            <div class="cs two"><div><h4>Problem</h4><p>The bank's anti-money-laundering (AML) process relied on manual steps and loosely documented rules, and the monitoring tool needed reliable data from core banking.</p></div><div><h4>Users</h4><p>Compliance officers and AML investigators, plus the developers building the integration.</p></div></div>
+            <div class="cs"><h4>What I did</h4><ul><li><b>Current state.</b> Mapped the as-is compliance process with the compliance team and highlighted manual handoffs and gaps.</li><li><b>Business rules.</b> Documented the transaction monitoring rules, including thresholds and the patterns that should raise an alert.</li><li><b>Future state.</b> Designed to-be process flows from alert to investigation, escalation and Suspicious Activity Report (SAR) filing.</li><li><b>Integration.</b> Wrote API requirements for the core banking integration: the data fields needed, how often they refresh and how errors are handled.</li><li><b>Adoption.</b> Prepared SOPs so compliance staff could follow the new process consistently.</li></ul></div>
+            <div class="cs"><h4>Metrics tracked</h4><div class="metrics"><span class="metric">Alert volume</span><span class="metric">Investigation turnaround</span><span class="metric">SAR filing timeliness</span></div></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="experience">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Career</p>
+        <h2>Professional experience</h2>
+      </div>
+      <div class="log">
+        <div class="entry now">
+          <div class="when"><span class="dates">Aug 2025 – Present</span><div class="place">Coimbatore, India</div></div>
+          <div class="rail"><span class="dot"></span></div>
+          <div class="what">
+            <h3>Product Analyst <span class="badge">Current</span></h3>
+            <p class="org">Pepagora</p>
+            <ul>
+              <li>Researched the market and competitors to identify product opportunities; built the feature list, roadmap and mind maps to prioritize enhancements for new releases.</li>
+              <li>Wrote user stories, epics, acceptance criteria, BRDs and PRDs; kept priorities aligned in Agile ceremonies and supported UAT cycles and test scenarios with QA.</li>
+              <li>Analyzed user behavior and product metrics and turned insights into roadmap recommendations presented to leadership.</li>
+              <li>Worked with UI/UX, engineering, data and QA teams through Agile sprints; managed stakeholder communication, prioritization and approvals.</li>
+              <li>Performed functional, UI and regression testing, tracked defects with developers and validated releases post-deployment.</li>
+              <li>Used generative AI tools (Claude, OpenAI, Perplexity) to speed up research, documentation and story drafting, validating outputs before use.</li>
+            </ul>
+            <p class="note">Joined as Product Management Intern, Jun – Aug 2025.</p>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="when"><span class="dates">May 2023 – Apr 2025</span><div class="place">New Jersey, USA</div></div>
+          <div class="rail"><span class="dot"></span></div>
+          <div class="what">
+            <h3>Business Analyst / Scrum Master</h3>
+            <p class="org">Inrika Inc</p>
+            <ul>
+              <li>Gathered and documented requirements across multiple client projects as the main client-facing liaison between stakeholders, product owners and developers.</li>
+              <li>Analyzed workflows to find gaps and inefficiencies, and recommended optimized solutions to stakeholders.</li>
+              <li>Facilitated stand-ups, sprint planning, backlog grooming, reviews and retrospectives; removed blockers and coached teams, improving sprint velocity and delivery consistency.</li>
+              <li>Translated business needs into user stories, acceptance criteria and process documentation; coordinated with QA on test planning, UAT and validation.</li>
+              <li>Built user flows, process flows and UI prototypes in Figma and Adobe XD; tracked client-project KPIs through Power BI and Tableau dashboards.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="when"><span class="dates">Jan – May 2023</span><div class="place">Kentucky, USA</div></div>
+          <div class="rail"><span class="dot"></span></div>
+          <div class="what">
+            <h3>Student Research Assistant</h3>
+            <p class="org">Northern Kentucky University</p>
+            <ul>
+              <li>Analyzed supply chain data in Excel to identify trends and process improvement opportunities; prepared reports and presentations for faculty.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Expertise</p>
+        <h2>Technical skills</h2>
+      </div>
+      <div class="skills">
+        <div class="card skill-group"><h3>Product &amp; Agile</h3><div class="chips"><span class="chip">User stories</span><span class="chip">Acceptance criteria</span><span class="chip">Backlog grooming &amp; prioritization</span><span class="chip">BRD / PRD</span><span class="chip">Competitive research</span><span class="chip">Workflow analysis</span><span class="chip">Roadmapping</span><span class="chip">UAT</span><span class="chip">Agile / Scrum</span><span class="chip">SAFe</span><span class="chip">Waterfall</span></div></div>
+        <div class="card skill-group"><h3>Analytics &amp; BI</h3><div class="chips"><span class="chip">SQL (MS SQL Server, MySQL, Oracle, IBM DB2)</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Excel</span><span class="chip">Google Analytics</span></div></div>
+        <div class="card skill-group"><h3>Tools</h3><div class="chips"><span class="chip">JIRA</span><span class="chip">Confluence</span><span class="chip">Azure DevOps</span><span class="chip">Zoho</span><span class="chip">MS Project</span><span class="chip">Miro</span><span class="chip">Trello</span><span class="chip">SharePoint</span><span class="chip">MS 365</span></div></div>
+        <div class="card skill-group"><h3>Design &amp; Prototyping</h3><div class="chips"><span class="chip">Figma</span><span class="chip">Adobe XD</span><span class="chip">Balsamiq</span><span class="chip">MS Visio</span><span class="chip">Lucidchart</span><span class="chip">Draw.io</span></div></div>
+        <div class="card skill-group"><h3>Generative AI</h3><div class="chips"><span class="chip">Claude</span><span class="chip">OpenAI</span><span class="chip">Perplexity</span><span class="chip">Lovable</span></div></div>
+        <div class="card skill-group"><h3>Domain exposure</h3><div class="chips"><span class="chip">B2B marketplaces</span><span class="chip">Healthcare claims</span><span class="chip">Banking &amp; AML</span><span class="chip">Fraud analytics</span><span class="chip">Supply chain</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="principles">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Working with me</p>
+        <h2>Principles I work by</h2>
+      </div>
+      <div class="principles">
+        <div class="card principle"><span class="pi"><svg class="i" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Evidence before opinion</h3><p>I back recommendations with user behaviour, product metrics and dashboards, so roadmap discussions start from data rather than the loudest voice.</p></div>
+        <div class="card principle"><span class="pi"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M7 9h4M7 13h10"/></svg></span><h3>Show, don't describe</h3><p>I prototype flows in Figma early, so stakeholders react to real screens and developers build from designs everyone has approved.</p></div>
+        <div class="card principle"><span class="pi"><svg class="i" viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></span><h3>If QA can't test it, it isn't ready</h3><p>Every user story I write has acceptance criteria clear enough for QA to turn into test scenarios.</p></div>
+        <div class="card principle"><span class="pi"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></span><h3>AI speeds me up, I stay accountable</h3><p>I use Claude, OpenAI and Perplexity to research and draft faster, and I check every output before it reaches the team.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="education">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Qualifications</p>
+        <h2>Education &amp; certifications</h2>
+      </div>
+      <div class="edu">
+        <div class="card edu-list">
+          <div class="degree">
+            <h3>Master of Business Administration</h3><span class="gpa">CGPA 3.7 / 4</span>
+            <span class="sub">Business Analytics &amp; Supply Chain Management · Northern Kentucky University, USA</span><span class="yr">May 2023</span>
+          </div>
+          <div class="degree">
+            <h3>Bachelor of Technology, Biotechnology</h3><span class="gpa">CGPA 8.6 / 10</span>
+            <span class="sub">Kumaraguru College of Technology, Coimbatore</span><span class="yr">May 2021</span>
+          </div>
+          <p class="abroad">Study abroad: Binghamton University, USA (2019) · Swinburne University of Technology, Australia (2018)</p>
+        </div>
+        <div class="certs">
+          <p class="eyebrow">Certifications</p>
+          <div class="cert"><span class="seal">CSPO</span>Certified Scrum Product Owner</div>
+          <div class="cert"><span class="seal">SMAC</span>Scrum Master Accredited Certification</div>
+          <div class="cert"><span class="seal">PMI</span>Project Management Ready</div>
+          <div class="cert"><span class="seal">TAB</span>Data Visualization using Tableau</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2>Let's work together</h2>
+    <p class="sub">Available for Product Analyst and Business Analyst opportunities. Feel free to reach out by email, phone or LinkedIn.</p>
+    <div class="foot-contacts">
+      <div class="fc"><span>Email</span><b style="user-select:all">e.devadharshini@gmail.com</b></div>
+      <div class="fc"><span>Mobile</span><b style="user-select:all">+91 88833 57641</b></div>
+      <div class="fc"><span>LinkedIn</span><a href="https://www.linkedin.com/in/devadharshinieswaran" target="_blank" rel="noopener">linkedin.com/in/devadharshinieswaran ↗</a></div>
+    </div>
+    <div class="foot"><span>© 2026 Devadharshini Eswaran</span><span>Coimbatore, Tamil Nadu, India</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  try{var saved=localStorage.getItem('theme'); if(saved) root.setAttribute('data-theme',saved);}catch(e){}
+  btn.addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme');
+    var isDark=cur?cur==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next=isDark?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next);}catch(e){}
+  });
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var el=document.getElementById(b.getAttribute('data-copy'));
+      var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1800);};
+      var fallback=function(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected';};
+      try{navigator.clipboard.writeText(el.textContent).then(done,fallback);}catch(e){fallback();}
+    });
+  });
+})();
+
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  if(!tabs.length) return;
+  function show(i,focus){
+    tabs.forEach(function(t,k){
+      var on=k===i; t.setAttribute('aria-selected',on?'true':'false'); t.tabIndex=on?0:-1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
+    });
+    if(focus) tabs[i].focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(i);});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'){e.preventDefault();show((i+1)%tabs.length,true);}
+      if(e.key==='ArrowLeft'){e.preventDefault();show((i+tabs.length-1)%tabs.length,true);}
+    });
+  });
+  show(0);
+})();
+</script>
+</body>
+</html>
